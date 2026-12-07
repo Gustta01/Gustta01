@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Gustavo de Assis 👋</h1>
+<h1 align="center">Olá, eu sou o Gustavo de Assis</h1>
 <p align="center">
   Estudante de <strong>Desenvolvimento de Sistemas (SENAI)</strong> • Salvador, BA
 </p>
