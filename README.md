@@ -10,7 +10,7 @@
 
 ---
 
-### 👨‍💻 Sobre mim
+### Sobre mim
 
 ```js
 const gustavo = {
@@ -40,12 +40,12 @@ const gustavo = {
 
 ---
 
-### 🍔 Projeto em Destaque
+### Projeto em Destaque
 
 <table>
   <tr>
     <td>
-      <h3><a href="https://github.com/Gustta01/burguerops">🍔 BurguerOPS — Gestão Operacional & Cardápio Digital</a></h3>
+      <h3><a href="https://github.com/Gustta01/burguerops">BurguerOPS — Gestão Operacional & Cardápio Digital</a></h3>
       <p>
         Sistema web full-stack desenvolvido para hamburguerias artesanais, integrando vitrine do cliente em tempo real, cozinha e gestão administrativa.
       </p>
@@ -64,7 +64,7 @@ const gustavo = {
   </tr>
 </table>
 
-### 📫 Vamos nos conectar!
+### Vamos nos conectar!
 
 <p align="center">
   <a href="https://github.com/Gustta01">
