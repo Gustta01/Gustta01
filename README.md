@@ -25,7 +25,7 @@ const gustavo = {
 
 ---
 
-### 🛠️ Stack & Ferramentas
+### Stack & Ferramentas
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,prisma,mysql,git,github,figma,vscode&perline=11" alt="Tecnologias de Gustavo de Assis" />
