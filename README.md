@@ -18,7 +18,7 @@ const gustavo = {
   local: "Salvador, BA - Brasil",
   formacao: "Técnico em Desenvolvimento de Sistemas — SENAI",
   focoAtual: ["Node.js", "JavaScript", "APIs REST", "MySQL", "Prisma ORM"],
-  diferenciais: ["Tempo Real (Socket.io)", "Segurança & LGPD", "Deploy em Nuvem"],
+  perfil: ["Curioso", "Focado em código organizado", "Gosto de resolver problemas reais"],
   objetivo: "Construir aplicações web modernas, seguras e prontas para produção"
 };
 ```
